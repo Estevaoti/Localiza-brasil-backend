@@ -1,0 +1,12 @@
+# Dependencias do Node.js
+node_modules/
+
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+
+# Arquivos de log
+*.log
+
+# Arquivos temporarios
+.DS_Store
