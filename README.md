@@ -194,8 +194,6 @@ https://github.com/Estevaoti/Localiza-brasil-app
 
 ## 14. Melhorias planejadas
 
-- Rota PUT para atualização de registros.
-- Rota DELETE para exclusão de registros.
 - Integração dessas operações com a interface mobile.
 
 ## 15. Autor
