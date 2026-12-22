@@ -1,6 +1,6 @@
 # Localiza Brasil — Backend
 
-Meu nome é Estevão Enoque Israel de Melo Campelo, aluno de Análise e Desenvolvimento de Sistemas (ADS). Este backend faz parte do meu projeto individual Localiza Brasil, desenvolvido para a avaliação final/recuperação.
+Meu nome é Estevão Enoque Israel de Melo Campelo, aluno de Análise e Desenvolvimento de Sistemas. Este backend faz parte do meu projeto individual Localiza Brasil, desenvolvido para a avaliação final.
 
 ## Para que serve o backend?
 
